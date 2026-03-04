@@ -8,7 +8,7 @@ int main() {
 
 	printf("Hello git\n");
 
-	printInt(18);
+	printInt(1000);
 
 	return 0;
 }
